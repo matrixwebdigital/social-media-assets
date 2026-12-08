@@ -8,4 +8,4 @@ Rules:
 - Only final, approved post images go here, in `batch-NN/PNNN.jpg`
 - No captions, strategy, drafts or anything private
 
-Status: **not created yet**, waiting for the owner's OK to create the public repo.
+Status: live. batch-02 = December 2026 posts (local source: `D:MWD Roofer nichesocial-postsbatch-02`).
